@@ -2,7 +2,6 @@
 
 [![Version Badge][version-image]][project-url]
 [![License][license-image]][license-url]
-[![Build Status][build-image]][build-url]
 
 > Declarative DOM building
 
@@ -112,7 +111,5 @@ This project is dedicated to the public domain as described by the [Unlicense](h
 
 [project-url]: https://github.com/ryanmorr/dominate
 [version-image]: https://img.shields.io/github/package-json/v/ryanmorr/dominate?color=blue&style=flat-square
-[build-url]: https://github.com/ryanmorr/dominate/actions
-[build-image]: https://img.shields.io/github/actions/workflow/status/ryanmorr/dominate/node.js.yml?style=flat-square
 [license-image]: https://img.shields.io/github/license/ryanmorr/dominate?color=blue&style=flat-square
 [license-url]: UNLICENSE
